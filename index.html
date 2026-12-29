@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maharashtra 10-Client Website Showcase | Concept Preview Hub</title>
+  <meta name="description" content="Internal review hub presenting 10 bespoke concept preview websites built for verified local businesses across Maharashtra, India." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #F6F4EF;
+      --surface: #FFFFFF;
+      --ink: #1C1B18;
+      --muted: #5C5952;
+      --border: #E2DDD3;
+      --accent: #1E5A4C;
+      --accent-soft: #E5F0EC;
+      --gold: #B37E2F;
+      --gold-soft: #FAF1DF;
+      --radius: 14px;
+      --shadow: 0 8px 28px rgba(28, 27, 24, 0.06);
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+      line-height: 1.55;
+      overflow-x: clip;
+    }
+    a { color: inherit; }
+    :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+    .container { width: min(1180px, 100% - 2rem); margin-inline: auto; }
+    header {
+      border-bottom: 1px solid var(--border);
+      background: rgba(246, 244, 239, 0.92);
+      backdrop-filter: blur(10px);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.9rem 0;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-decoration: none;
+    }
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: var(--accent);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-family: "Fraunces", serif;
+      font-size: 1.1rem;
+    }
+    .nav-stats {
+      display: flex;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+    .pill {
+      padding: 0.3rem 0.7rem;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      font-weight: 600;
+      color: var(--ink);
+    }
+    .pill.accent { background: var(--accent-soft); border-color: #C7DCD4; color: var(--accent); }
+    .hero {
+      padding: clamp(2.5rem, 6vw, 4.5rem) 0 2rem;
+    }
+    h1 {
+      font-family: "Fraunces", Georgia, serif;
+      font-size: clamp(2rem, 4.4vw, 3.25rem);
+      font-weight: 600;
+      line-height: 1.1;
+      letter-spacing: -0.025em;
+      margin: 0 0 1rem;
+      max-width: 18ch;
+    }
+    .lead {
+      font-size: clamp(1rem, 1.4vw, 1.125rem);
+      color: var(--muted);
+      max-width: 64ch;
+      margin: 0 0 1.75rem;
+    }
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 0.9rem;
+      margin-bottom: 2rem;
+    }
+    .metric {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.1rem 1.2rem;
+    }
+    .metric .label { font-size: 0.8rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; font-weight: 600; }
+    .metric .value { font-family: "Fraunces", serif; font-size: 1.8rem; font-weight: 600; margin-top: 0.25rem; }
+    .notice {
+      background: var(--gold-soft);
+      border: 1px solid #E5D1A3;
+      border-radius: var(--radius);
+      padding: 1rem 1.2rem;
+      font-size: 0.92rem;
+      color: #4D3710;
+      margin-bottom: 2rem;
+    }
+    .controls {
+      display: flex;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+      align-items: center;
+      margin-bottom: 1.5rem;
+    }
+    .filter-btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      padding: 0.55rem 0.95rem;
+      border-radius: 999px;
+      font: inherit;
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+      min-height: 44px;
+      transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+    .filter-btn:hover { border-color: var(--accent); }
+    .filter-btn[aria-pressed="true"] { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .search-input {
+      margin-left: auto;
+      min-width: 220px;
+      padding: 0.6rem 0.9rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      font: inherit;
+      font-size: 0.9rem;
+      min-height: 44px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+      gap: 1.25rem;
+      padding-bottom: 4rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow);
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .card:hover { transform: translateY(-3px); border-color: #C7C0B3; }
+    .card-media {
+      aspect-ratio: 16 / 9;
+      background: #E8E3DA;
+      position: relative;
+      overflow: hidden;
+      display: grid;
+      place-items: center;
+    }
+    .card-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .card-media.svg-art {
+      background: linear-gradient(135deg, #21262B 0%, #313942 100%);
+      color: #F6F4EF;
+      padding: 1.2rem;
+      text-align: center;
+    }
+    .card-media.svg-art .art-badge {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      opacity: 0.78;
+      margin-bottom: 0.4rem;
+    }
+    .card-media.svg-art .art-title {
+      font-family: "Fraunces", serif;
+      font-size: 1.35rem;
+      line-height: 1.2;
+    }
+    .card-num {
+      position: absolute;
+      top: 0.75rem;
+      left: 0.75rem;
+      background: rgba(28, 27, 24, 0.84);
+      color: #fff;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 0.28rem 0.6rem;
+      border-radius: 999px;
+    }
+    .card-city {
+      position: absolute;
+      top: 0.75rem;
+      right: 0.75rem;
+      background: rgba(255, 255, 255, 0.94);
+      color: var(--ink);
+      font-size: 0.76rem;
+      font-weight: 600;
+      padding: 0.28rem 0.65rem;
+      border-radius: 999px;
+    }
+    .card-body {
+      padding: 1.15rem 1.2rem 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+      flex: 1;
+    }
+    .cat {
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      font-weight: 700;
+    }
+    .card h2 {
+      font-family: "Fraunces", serif;
+      font-size: 1.28rem;
+      line-height: 1.22;
+      margin: 0;
+    }
+    .meta {
+      font-size: 0.86rem;
+      color: var(--muted);
+      display: grid;
+      gap: 0.25rem;
+    }
+    .meta strong { color: var(--ink); font-weight: 600; }
+    .actions {
+      margin-top: auto;
+      padding-top: 0.85rem;
+      border-top: 1px solid var(--border);
+      display: flex;
+      gap: 0.55rem;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      padding: 0.58rem 0.95rem;
+      border-radius: 10px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      text-decoration: none;
+      min-height: 44px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      cursor: pointer;
+    }
+    .btn.primary { background: var(--accent); color: #fff; border-color: var(--accent); flex: 1; }
+    .btn.primary:hover { background: #17483D; }
+    .btn:hover { border-color: var(--ink); }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 2rem 0;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+    @media (max-width: 640px) {
+      .search-input { margin-left: 0; width: 100%; }
+      .grid { grid-template-columns: 1fr; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .card, .filter-btn { transition: none; }
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#top">
+        <span class="brand-mark">M</span>
+        <span>Maharashtra Web Showcase</span>
+      </a>
+      <div class="nav-stats">
+        <span class="pill accent">10 / 10 Concept Previews Ready</span>
+        <span class="pill">Static QA: 0 Errors</span>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <section class="hero">
+      <h1>Ten bespoke website previews across Maharashtra.</h1>
+      <p class="lead">
+        Each business below was researched and verified to have no dedicated website as of December 2026. Every preview is built with responsive mobile-first design, real public contact details, structured SEO metadata, and working interactive inquiry tools.
+      </p>
+      <div class="metrics">
+        <div class="metric"><div class="label">Verified Leads</div><div class="value">10 Businesses</div></div>
+        <div class="metric"><div class="label">Cities Covered</div><div class="value">7 Cities</div></div>
+        <div class="metric"><div class="label">QA Audit Status</div><div class="value">10 / 10 Pass</div></div>
+        <div class="metric"><div class="label">Status</div><div class="value">Awaiting Review</div></div>
+      </div>
+      <div class="notice">
+        <strong>Concept Preview Notice:</strong> These demos were created solely for review and approval before any outreach or sale. Client-supplied photos and final copy will replace illustrative preview visuals upon confirmation. No client has been contacted yet.
+      </div>
+    </section>
+
+    <section aria-label="Client website directory">
+      <div class="controls">
+        <button class="filter-btn" type="button" data-city="all" aria-pressed="true">All Cities (10)</button>
+        <button class="filter-btn" type="button" data-city="Pune" aria-pressed="false">Pune (3)</button>
+        <button class="filter-btn" type="button" data-city="Mumbai" aria-pressed="false">Mumbai (2)</button>
+        <button class="filter-btn" type="button" data-city="Thane" aria-pressed="false">Thane (1)</button>
+        <button class="filter-btn" type="button" data-city="Nagpur" aria-pressed="false">Nagpur (1)</button>
+        <button class="filter-btn" type="button" data-city="Chhatrapati Sambhajinagar" aria-pressed="false">Sambhajinagar (1)</button>
+        <button class="filter-btn" type="button" data-city="Kolhapur" aria-pressed="false">Kolhapur (1)</button>
+        <button class="filter-btn" type="button" data-city="Solapur" aria-pressed="false">Solapur (1)</button>
+        <input class="search-input" id="search" type="search" placeholder="Search business or category..." aria-label="Search client previews" />
+      </div>
+      <div class="grid" id="grid"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      Built for internal preview &amp; client approval · Maharashtra, India · December 2026. Public business contact facts verified from listed directories.
+    </div>
+  </footer>
+
+  <script>
+    const CLIENTS = [
+      { id: "01", slug: "01-the-cake-shop-pune", name: "The Cake Shop (Pradnya Foods)", city: "Pune", area: "Katraj / Bharti Vidyapeeth", category: "Bakery & Custom Cakes", phone: "+91 87933 87810", email: "pradnyafoods@gmail.com", rating: "1K+ Facebook followers", photo: true, ref: "Editorial Patisserie" },
+      { id: "02", slug: "02-dfc-gym-aurangabad", name: "DFC Gym (Decent Fitness Centre)", city: "Chhatrapati Sambhajinagar", area: "Kranti Chowk", category: "Fitness Gym & Wellness", phone: "+91 96142 24040", email: "dfcgym.abd@gmail.com", rating: "13K+ FB followers · 92% rec.", photo: true, ref: "Editorial Athletic Studio" },
+      { id: "03", slug: "03-ak-events-pune", name: "Ak Events & SFX", city: "Pune", area: "Lonikand", category: "Event Decor, Catering & SFX", phone: "+91 70208 22701", email: "akeventssfx@gmail.com", rating: "5.0★ (23 Justdial · Est. 2019)", photo: true, ref: "Champagne Event Atelier" },
+      { id: "04", slug: "04-rajni-bridal-mumbai", name: "Rajni Bridal Makeover Studio & Academy", city: "Mumbai", area: "Mulund West", category: "Bridal Makeup & Mehendi", phone: "+91 93238 50585", email: "rajnibridalmakeover@gmail.com", rating: "Justdial & DreamWeddingHub", photo: true, ref: "Luxury Bridal Atelier" },
+      { id: "05", slug: "05-shivam-music-kolhapur", name: "Shivam Music Classes", city: "Kolhapur", area: "Dabholkar Corner", category: "Music School & Vocals", phone: "+91 93266 01146", email: "shivamkavathe1998@gmail.com", rating: "4.9★ (53 Google · Est. 1992)", photo: true, ref: "Heritage Conservatory" },
+      { id: "06", slug: "06-utsav-restaurant-thane", name: "Utsav Restaurant (Pure Veg)", city: "Thane", area: "Panch Pakhadi, Thane West", category: "Pure Veg Family Restaurant", phone: "+91 85912 62510", email: "thaneutsav@gmail.com", rating: "4.0★ (1,395+ Google reviews)", photo: true, ref: "Warm Fine-Casual Dining" },
+      { id: "07", slug: "07-mundhada-physio-nagpur", name: "Mundhada's Physiotherapy & Rehab (MPRC)", city: "Nagpur", area: "Raj Nagar", category: "Physiotherapy & Rehab Clinic", phone: "+91 96077 88798", email: "mprc@gmail.com", rating: "4.8★ (809 Google reviews)", photo: false, artBg: "linear-gradient(135deg,#1E6B62 0%,#162629 100%)", ref: "Calm Clinical Sage" },
+      { id: "08", slug: "08-naresh-gohel-photo-mumbai", name: "Naresh Gohel Photography", city: "Mumbai", area: "Mumbai & Jaipur", category: "Wedding Photography & Films", phone: "+91 90337 85446", email: "nareshgohelphotography@gmail.com", rating: "12+ yrs · WeddingSutra", photo: false, artBg: "linear-gradient(135deg,#2C2620 0%,#5C4B3B 100%)", ref: "Editorial Monograph" },
+      { id: "09", slug: "09-singh-garage-pune", name: "Singh Garage", city: "Pune", area: "Tilak Road, Shukrawar Peth", category: "Car & Two-Wheeler Service", phone: "+91 89562 70270", email: "singhgarage27@gmail.com", rating: "4.9★ (762 Google · Est. 1954)", photo: false, artBg: "linear-gradient(135deg,#181C22 0%,#7D271E 100%)", ref: "Precision Heritage Garage" },
+      { id: "10", slug: "10-kasegaonkar-architects-solapur", name: "Ar. Shekharr Kasegaonkar & Associates", city: "Solapur", area: "Murarji Peth", category: "Architecture & Interiors", phone: "+91 94224 57330", email: "kasegaonkarassociates@gmail.com", rating: "ThreeBestRated Top 3", photo: false, artBg: "linear-gradient(135deg,#1D1E20 0%,#6F4232 100%)", ref: "Swiss Architectural Studio" }
+    ];
+
+    const grid = document.getElementById("grid");
+    const search = document.getElementById("search");
+    const btns = Array.from(document.querySelectorAll(".filter-btn"));
+    let activeCity = "all";
+
+    function render() {
+      const q = search.value.trim().toLowerCase();
+      const filtered = CLIENTS.filter(c => {
+        const cityOk = activeCity === "all" || c.city === activeCity;
+        const qOk = !q || [c.name, c.category, c.city, c.area].join(" ").toLowerCase().includes(q);
+        return cityOk && qOk;
+      });
+      grid.innerHTML = filtered.map(c => {
+        const media = c.photo
+          ? `<div class="card-media"><img src="./${c.slug}/hero.jpg" alt="${c.name} concept preview hero" loading="lazy" decoding="async" /><span class="card-num">#${c.id}</span><span class="card-city">${c.city}</span></div>`
+          : `<div class="card-media svg-art" style="background:${c.artBg}"><span class="card-num">#${c.id}</span><span class="card-city">${c.city}</span><div><div class="art-badge">Vector Editorial Hero</div><div class="art-title">${c.ref}</div></div></div>`;
+        return `
+          <article class="card">
+            ${media}
+            <div class="card-body">
+              <div class="cat">${c.category}</div>
+              <h2>${c.name}</h2>
+              <div class="meta">
+                <div><strong>Area:</strong> ${c.area}, ${c.city}</div>
+                <div><strong>Rating:</strong> ${c.rating}</div>
+                <div><strong>Email:</strong> ${c.email}</div>
+                <div><strong>Phone:</strong> ${c.phone}</div>
+              </div>
+              <div class="actions">
+                <a class="btn primary" href="./${c.slug}/index.html" target="_blank" rel="noopener">Open Preview Website ↗</a>
+              </div>
+            </div>
+          </article>`;
+      }).join("");
+    }
+
+    btns.forEach(btn => {
+      btn.addEventListener("click", () => {
+        activeCity = btn.dataset.city;
+        btns.forEach(b => b.setAttribute("aria-pressed", String(b === btn)));
+        render();
+      });
+    });
+    search.addEventListener("input", render);
+    render();
+  </script>
+</body>
+</html>

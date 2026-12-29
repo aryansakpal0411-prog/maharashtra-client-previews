@@ -1,0 +1,2372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Utsav Restaurant (Pure Veg) | South Indian, North Indian &amp; Family Dining in Panch Pakhadi, Thane West</title>
+  <meta name="description" content="Utsav Restaurant (Pure Veg) at Panch Pakhadi, Thane West. Open daily 8:00 AM – 11:30 PM for breakfast, lunch &amp; dinner. Jain &amp; Vegan options, AC family seating, takeaway &amp; wheelchair accessible. Rated 4.0★ across 1,395+ Google reviews." />
+  <meta property="og:title" content="Utsav Restaurant (Pure Veg) — Panch Pakhadi, Thane West" />
+  <meta property="og:description" content="Warm family pure-veg dining on Arun Kumar Vaidya Road, Thane West. South Indian, North Indian, Chinese &amp; Beverages with Jain and Vegan options." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_IN" />
+  <meta name="theme-color" content="#245338" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Utsav Restaurant (Pure Veg)",
+    "servesCuisine": ["South Indian", "North Indian", "Chinese", "Vegetarian"],
+    "telephone": "+918591262510",
+    "email": "thaneutsav@gmail.com",
+    "sameAs": ["https://www.facebook.com/utsavrestaurant"],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Sarika Apartments, Arun Kumar Vaidya Road, Panch Pakhadi",
+      "addressLocality": "Thane West, Thane",
+      "addressRegion": "Maharashtra",
+      "postalCode": "400606",
+      "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "08:00",
+        "closes": "23:30"
+      }
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.0",
+      "reviewCount": "1395",
+      "bestRating": "5"
+    }
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg-parchment: #FAF5EE;
+      --bg-sand: #F2E8DB;
+      --bg-card: #FFFDF9;
+      --terracotta: #9B3A1E;
+      --terracotta-dark: #7A2C16;
+      --herb: #245338;
+      --herb-dark: #1B3F2A;
+      --brass: #C5933A;
+      --brass-dark: #8F671E;
+      --espresso: #231B16;
+      --body: #42362E;
+      --muted: #695B51;
+      --line: rgba(35, 27, 22, 0.12);
+      --line-strong: rgba(35, 27, 22, 0.24);
+      --radius: 8px;
+      --shadow: 0 18px 40px -22px rgba(35, 27, 22, 0.28);
+      --font-display: 'DM Serif Display', Georgia, 'Times New Roman', serif;
+      --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --container: 1200px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 82px;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      background-color: var(--bg-parchment);
+      color: var(--body);
+      line-height: 1.62;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input, select, textarea {
+      font: inherit;
+      color: inherit;
+    }
+
+    :focus-visible {
+      outline: 2.5px solid var(--terracotta);
+      outline-offset: 3px;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .container {
+      width: min(100% - 2rem, var(--container));
+      margin-inline: auto;
+    }
+
+    /* Authentic Indian Pure-Veg Symbol */
+    .veg-mark {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 15px;
+      height: 15px;
+      border: 1.5px solid var(--herb);
+      border-radius: 2px;
+      background: #FFFDF9;
+      flex-shrink: 0;
+    }
+
+    .veg-mark::after {
+      content: '';
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--herb);
+    }
+
+    /* Dismissible Preview Ribbon */
+    .preview-bar {
+      background: var(--espresso);
+      color: #F4ECE1;
+      font-size: 0.81rem;
+      line-height: 1.4;
+      border-bottom: 1px solid rgba(197, 147, 58, 0.35);
+    }
+
+    .preview-bar__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding: 0.48rem 0;
+    }
+
+    .preview-bar__close {
+      background: transparent;
+      border: 1px solid rgba(244, 236, 225, 0.35);
+      color: #F4ECE1;
+      min-width: 36px;
+      min-height: 36px;
+      border-radius: 4px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .preview-bar__close:hover {
+      background: rgba(255, 255, 255, 0.12);
+    }
+
+    /* Sticky Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 45;
+      background: rgba(250, 245, 238, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      min-height: 74px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      flex-shrink: 0;
+    }
+
+    .brand__logo {
+      width: 40px;
+      height: 40px;
+      flex-shrink: 0;
+    }
+
+    .brand__name {
+      font-family: var(--font-display);
+      font-size: 1.32rem;
+      line-height: 1.05;
+      color: var(--espresso);
+      display: block;
+    }
+
+    .brand__sub {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--herb);
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+      margin-top: 2px;
+    }
+
+    .desktop-nav {
+      display: none;
+      align-items: center;
+      gap: 1.5rem;
+    }
+
+    .desktop-nav a {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--espresso);
+      padding: 0.3rem 0;
+      position: relative;
+      transition: color 0.2s ease;
+    }
+
+    .desktop-nav a:hover {
+      color: var(--terracotta);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+    }
+
+    .bag-trigger {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      min-height: 44px;
+      padding: 0.45rem 0.9rem;
+      border-radius: var(--radius);
+      border: 1px solid var(--herb);
+      background: var(--herb);
+      color: #FFFDF9;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.2s ease;
+    }
+
+    .bag-trigger:hover {
+      background: var(--herb-dark);
+    }
+
+    .bag-count {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 22px;
+      height: 22px;
+      padding: 0 5px;
+      border-radius: 999px;
+      background: var(--brass);
+      color: var(--espresso);
+      font-size: 0.76rem;
+      font-weight: 700;
+    }
+
+    .menu-toggle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      border-radius: var(--radius);
+      border: 1px solid var(--line-strong);
+      background: var(--bg-card);
+      color: var(--espresso);
+      cursor: pointer;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      min-height: 46px;
+      padding: 0.72rem 1.4rem;
+      border-radius: var(--radius);
+      border: 1px solid transparent;
+      font-size: 0.92rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.15s ease;
+      text-align: center;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn--terracotta {
+      background: var(--terracotta);
+      color: #FFFDF9;
+      border-color: var(--terracotta);
+    }
+
+    .btn--terracotta:hover {
+      background: var(--terracotta-dark);
+      border-color: var(--terracotta-dark);
+    }
+
+    .btn--herb {
+      background: var(--herb);
+      color: #FFFDF9;
+      border-color: var(--herb);
+    }
+
+    .btn--herb:hover {
+      background: var(--herb-dark);
+      border-color: var(--herb-dark);
+    }
+
+    .btn--outline {
+      background: transparent;
+      color: var(--espresso);
+      border-color: var(--line-strong);
+    }
+
+    .btn--outline:hover {
+      background: var(--bg-sand);
+      border-color: var(--espresso);
+    }
+
+    .btn--hero-outline {
+      background: rgba(35, 27, 22, 0.45);
+      color: #FFFDF9;
+      border-color: rgba(255, 253, 249, 0.65);
+      backdrop-filter: blur(4px);
+    }
+
+    .btn--hero-outline:hover {
+      background: rgba(255, 253, 249, 0.16);
+      border-color: #FFFDF9;
+    }
+
+    /* Mobile Drawer */
+    .mobile-drawer {
+      position: fixed;
+      inset: 0;
+      z-index: 65;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.25s ease;
+    }
+
+    .mobile-drawer.is-open {
+      pointer-events: auto;
+      opacity: 1;
+    }
+
+    .drawer-backdrop {
+      position: absolute;
+      inset: 0;
+      background: rgba(35, 27, 22, 0.58);
+    }
+
+    .mobile-drawer__panel {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: min(86vw, 330px);
+      height: 100%;
+      background: var(--bg-parchment);
+      border-left: 3px solid var(--herb);
+      padding: 1.25rem 1.4rem 2rem;
+      display: flex;
+      flex-direction: column;
+      transform: translateX(100%);
+      transition: transform 0.26s ease;
+      overflow-y: auto;
+    }
+
+    .mobile-drawer.is-open .mobile-drawer__panel {
+      transform: translateX(0);
+    }
+
+    .drawer-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .mobile-drawer__nav {
+      display: flex;
+      flex-direction: column;
+      margin-top: 0.75rem;
+    }
+
+    .mobile-drawer__nav a {
+      padding: 0.85rem 0;
+      min-height: 44px;
+      display: flex;
+      align-items: center;
+      font-weight: 600;
+      color: var(--espresso);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .mobile-drawer__foot {
+      margin-top: auto;
+      padding-top: 1.25rem;
+      display: grid;
+      gap: 0.65rem;
+    }
+
+    /* Rich Full-Bleed Hero */
+    .hero {
+      position: relative;
+      min-height: clamp(470px, 72vh, 660px);
+      display: flex;
+      align-items: center;
+      background: var(--espresso);
+      overflow: hidden;
+      color: #FFFDF9;
+    }
+
+    .hero__media {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    .hero__scrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        102deg,
+        rgba(24, 17, 13, 0.91) 0%,
+        rgba(28, 20, 15, 0.80) 44%,
+        rgba(28, 20, 15, 0.34) 76%,
+        rgba(24, 17, 13, 0.42) 100%
+      );
+    }
+
+    .hero__inner {
+      position: relative;
+      z-index: 2;
+      padding: clamp(3.25rem, 6vw, 5.25rem) 0;
+      max-width: 650px;
+    }
+
+    .hero__kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      color: #F4D28A;
+      margin-bottom: 1.1rem;
+    }
+
+    .hero h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2.25rem, 4.9vw, 3.85rem);
+      line-height: 1.09;
+      margin: 0 0 1.1rem;
+      color: #FFFDF9;
+      font-weight: 400;
+      letter-spacing: -0.01em;
+    }
+
+    .hero__lead {
+      font-size: clamp(1rem, 1.45vw, 1.12rem);
+      color: #F0E6D8;
+      margin: 0 0 1.75rem;
+      max-width: 52ch;
+    }
+
+    .hero__actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+      margin-bottom: 1.65rem;
+    }
+
+    .hero__meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.5rem;
+      font-size: 0.86rem;
+      color: #EADCCB;
+      padding-top: 1.25rem;
+      border-top: 1px solid rgba(255, 253, 249, 0.22);
+    }
+
+    .hero__meta strong {
+      color: #FFFDF9;
+    }
+
+    /* Highlights Bar */
+    .highlights-bar {
+      background: var(--herb);
+      color: #FFFDF9;
+      border-top: 2px solid var(--brass);
+      border-bottom: 2px solid var(--brass);
+    }
+
+    .highlights-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.25rem 1rem;
+      padding: 1.75rem 0;
+    }
+
+    .highlight-cell {
+      border-left: 2px solid rgba(197, 147, 58, 0.7);
+      padding-left: 0.9rem;
+    }
+
+    .highlight-cell__title {
+      font-family: var(--font-display);
+      font-size: clamp(1.18rem, 2.2vw, 1.48rem);
+      line-height: 1.2;
+      color: #F8DFAA;
+    }
+
+    .highlight-cell__sub {
+      font-size: 0.81rem;
+      color: #E2EDE6;
+      margin-top: 0.2rem;
+    }
+
+    /* Sections */
+    .section {
+      padding: clamp(3.5rem, 6vw, 5.25rem) 0;
+    }
+
+    .section--sand {
+      background: var(--bg-sand);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .section--espresso {
+      background: var(--espresso);
+      color: #F5ECE0;
+    }
+
+    .eyebrow {
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--terracotta);
+      margin: 0 0 0.65rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+    }
+
+    .section--espresso .eyebrow {
+      color: #EFC675;
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.85rem, 3.5vw, 2.75rem);
+      line-height: 1.15;
+      color: var(--espresso);
+      margin: 0 0 0.75rem;
+      font-weight: 400;
+    }
+
+    .section--espresso .section-title {
+      color: #FFFDF9;
+    }
+
+    .section-desc {
+      font-size: clamp(0.96rem, 1.3vw, 1.04rem);
+      color: var(--muted);
+      margin: 0;
+      max-width: 62ch;
+    }
+
+    .section--espresso .section-desc {
+      color: #D7CABB;
+    }
+
+    /* Interactive Menu */
+    .menu-top {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .menu-controls {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .category-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+    }
+
+    .cat-tab {
+      min-height: 44px;
+      padding: 0.5rem 1.05rem;
+      border-radius: var(--radius);
+      border: 1px solid var(--line-strong);
+      background: var(--bg-card);
+      color: var(--espresso);
+      font-size: 0.87rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .cat-tab:hover {
+      border-color: var(--terracotta);
+    }
+
+    .cat-tab[aria-selected="true"] {
+      background: var(--terracotta);
+      border-color: var(--terracotta);
+      color: #FFFDF9;
+    }
+
+    .search-box {
+      position: relative;
+      max-width: 400px;
+      width: 100%;
+    }
+
+    .search-box svg {
+      position: absolute;
+      left: 0.9rem;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--muted);
+      pointer-events: none;
+    }
+
+    .search-box input {
+      width: 100%;
+      min-height: 46px;
+      padding: 0.6rem 2.75rem 0.6rem 2.55rem;
+      border-radius: var(--radius);
+      border: 1px solid var(--line-strong);
+      background: var(--bg-card);
+      color: var(--espresso);
+      font-size: 0.93rem;
+    }
+
+    .search-box input:focus {
+      outline: none;
+      border-color: var(--terracotta);
+      box-shadow: 0 0 0 3px rgba(155, 58, 30, 0.14);
+    }
+
+    .search-clear {
+      position: absolute;
+      right: 0.35rem;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 36px;
+      height: 36px;
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      cursor: pointer;
+      border-radius: 4px;
+      display: none;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .search-clear.is-visible {
+      display: inline-flex;
+    }
+
+    .menu-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.9rem;
+    }
+
+    .dish-card {
+      background: var(--bg-card);
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--herb);
+      border-radius: 6px;
+      padding: 1.05rem 1.15rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .dish-card:hover {
+      border-color: var(--terracotta);
+      box-shadow: 0 10px 24px -18px rgba(35, 27, 22, 0.35);
+    }
+
+    .dish-card[hidden] {
+      display: none;
+    }
+
+    .dish-info {
+      min-width: 0;
+    }
+
+    .dish-cat {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--herb);
+      margin-bottom: 0.25rem;
+    }
+
+    .dish-name {
+      font-family: var(--font-display);
+      font-size: 1.22rem;
+      font-weight: 400;
+      color: var(--espresso);
+      margin: 0 0 0.2rem;
+      line-height: 1.2;
+    }
+
+    .dish-price {
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: var(--terracotta);
+    }
+
+    .dish-actions {
+      flex-shrink: 0;
+    }
+
+    .add-btn {
+      min-height: 44px;
+      padding: 0.45rem 0.95rem;
+      border-radius: 6px;
+      border: 1px solid var(--herb);
+      background: #FFFDF9;
+      color: var(--herb);
+      font-size: 0.85rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .add-btn:hover {
+      background: var(--herb);
+      color: #FFFDF9;
+    }
+
+    .qty-stepper {
+      display: inline-flex;
+      align-items: center;
+      border: 1px solid var(--herb);
+      border-radius: 6px;
+      overflow: hidden;
+      background: var(--herb);
+      color: #FFFDF9;
+    }
+
+    .qty-stepper button {
+      width: 36px;
+      height: 42px;
+      border: 0;
+      background: transparent;
+      color: #FFFDF9;
+      font-size: 1.15rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .qty-stepper button:hover {
+      background: rgba(255, 255, 255, 0.16);
+    }
+
+    .qty-stepper span {
+      min-width: 28px;
+      text-align: center;
+      font-size: 0.88rem;
+      font-weight: 700;
+    }
+
+    .menu-empty {
+      display: none;
+      padding: 2rem;
+      text-align: center;
+      border: 1px dashed var(--line-strong);
+      border-radius: var(--radius);
+      background: var(--bg-card);
+      color: var(--muted);
+    }
+
+    .menu-empty.is-visible {
+      display: block;
+    }
+
+    .menu-disclaimer {
+      margin-top: 1.35rem;
+      font-size: 0.84rem;
+      color: var(--muted);
+      padding: 0.85rem 1rem;
+      border-left: 3px solid var(--brass);
+      background: var(--bg-card);
+    }
+
+    /* Sticky Bottom Bag Summary when cart has items */
+    .floating-bag-bar {
+      position: fixed;
+      left: 50%;
+      bottom: 1rem;
+      transform: translateX(-50%) translateY(150%);
+      width: min(calc(100% - 1.5rem), 520px);
+      background: var(--espresso);
+      color: #FFFDF9;
+      border: 1px solid var(--brass);
+      border-radius: 10px;
+      padding: 0.7rem 0.9rem 0.7rem 1.1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      box-shadow: 0 18px 36px rgba(0, 0, 0, 0.36);
+      z-index: 42;
+      transition: transform 0.25s ease;
+    }
+
+    .floating-bag-bar.is-visible {
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .floating-bag-bar__meta {
+      font-size: 0.86rem;
+      line-height: 1.25;
+    }
+
+    .floating-bag-bar__meta strong {
+      display: block;
+      font-size: 1rem;
+      color: #F6DC9F;
+    }
+
+    /* Takeaway Inquiry Cart Drawer */
+    .cart-drawer {
+      position: fixed;
+      inset: 0;
+      z-index: 70;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.25s ease;
+    }
+
+    .cart-drawer.is-open {
+      pointer-events: auto;
+      opacity: 1;
+    }
+
+    .cart-drawer__panel {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: min(94vw, 420px);
+      height: 100%;
+      background: var(--bg-parchment);
+      border-left: 3px solid var(--terracotta);
+      display: flex;
+      flex-direction: column;
+      transform: translateX(100%);
+      transition: transform 0.26s ease;
+    }
+
+    .cart-drawer.is-open .cart-drawer__panel {
+      transform: translateX(0);
+    }
+
+    .cart-head {
+      padding: 1.15rem 1.3rem;
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: var(--bg-card);
+    }
+
+    .cart-head h2 {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      font-weight: 400;
+      margin: 0;
+      color: var(--espresso);
+    }
+
+    .cart-body {
+      flex: 1;
+      overflow-y: auto;
+      padding: 1.15rem 1.3rem;
+    }
+
+    .cart-empty {
+      padding: 2.25rem 1rem;
+      text-align: center;
+      color: var(--muted);
+    }
+
+    .cart-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 0.75rem;
+    }
+
+    .cart-item {
+      background: var(--bg-card);
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 0.8rem 0.9rem;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 0.65rem;
+      align-items: center;
+    }
+
+    .cart-item__name {
+      font-weight: 700;
+      color: var(--espresso);
+      font-size: 0.94rem;
+    }
+
+    .cart-item__price {
+      font-size: 0.83rem;
+      color: var(--muted);
+    }
+
+    .cart-item__controls {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    .cart-mini-btn {
+      width: 34px;
+      height: 34px;
+      border: 1px solid var(--line-strong);
+      border-radius: 4px;
+      background: var(--bg-parchment);
+      color: var(--espresso);
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .cart-remove {
+      background: transparent;
+      border: 0;
+      color: var(--terracotta);
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+      padding: 0.25rem 0.35rem;
+      text-decoration: underline;
+    }
+
+    .cart-foot {
+      border-top: 1px solid var(--line-strong);
+      padding: 1.15rem 1.3rem 1.4rem;
+      background: var(--bg-card);
+      display: grid;
+      gap: 0.8rem;
+    }
+
+    .cart-subtotal {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: 0.95rem;
+    }
+
+    .cart-subtotal strong {
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      font-weight: 400;
+      color: var(--terracotta);
+    }
+
+    .cart-options {
+      display: grid;
+      gap: 0.6rem;
+    }
+
+    .cart-options input,
+    .cart-options select {
+      width: 100%;
+      min-height: 42px;
+      padding: 0.45rem 0.75rem;
+      border: 1px solid var(--line-strong);
+      border-radius: 6px;
+      background: var(--bg-parchment);
+      font-size: 0.88rem;
+    }
+
+    /* Dining & Family Gathering Info */
+    .dining-grid {
+      display: grid;
+      gap: 2.25rem;
+      align-items: start;
+    }
+
+    .dining-list {
+      display: grid;
+      gap: 0;
+      border-top: 1px solid var(--line-strong);
+      margin-top: 1.5rem;
+    }
+
+    .dining-row {
+      display: grid;
+      grid-template-columns: 44px 1fr;
+      gap: 1rem;
+      padding: 1.1rem 0;
+      border-bottom: 1px solid var(--line);
+      align-items: start;
+    }
+
+    .dining-row svg {
+      color: var(--herb);
+      margin-top: 0.15rem;
+    }
+
+    .dining-row h3 {
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      font-weight: 400;
+      color: var(--espresso);
+      margin: 0 0 0.25rem;
+    }
+
+    .dining-row p {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .hours-plaque {
+      background: var(--terracotta);
+      color: #FFFDF9;
+      border-radius: var(--radius);
+      padding: clamp(1.75rem, 3.5vw, 2.5rem);
+      border-top: 4px solid var(--brass);
+    }
+
+    .hours-plaque__kicker {
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: #F7DFA8;
+      margin: 0 0 0.45rem;
+    }
+
+    .hours-plaque h3 {
+      font-family: var(--font-display);
+      font-size: 1.65rem;
+      font-weight: 400;
+      margin: 0 0 1rem;
+      line-height: 1.2;
+    }
+
+    .meal-slots {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 1.4rem;
+      display: grid;
+      gap: 0.65rem;
+      font-size: 0.94rem;
+    }
+
+    .meal-slots li {
+      padding-bottom: 0.6rem;
+      border-bottom: 1px solid rgba(255, 253, 249, 0.22);
+      display: flex;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    /* Reservation Form */
+    .reserve-grid {
+      display: grid;
+      gap: 2.25rem;
+      align-items: start;
+    }
+
+    .reserve-card {
+      background: var(--bg-card);
+      color: var(--body);
+      border-top: 4px solid var(--brass);
+      border-radius: var(--radius);
+      padding: clamp(1.5rem, 3.2vw, 2.25rem);
+      box-shadow: var(--shadow);
+    }
+
+    .form-grid {
+      display: grid;
+      gap: 1.05rem;
+    }
+
+    .form-row-2 {
+      display: grid;
+      gap: 1.05rem;
+    }
+
+    .field label {
+      display: block;
+      font-size: 0.83rem;
+      font-weight: 700;
+      color: var(--espresso);
+      margin-bottom: 0.35rem;
+    }
+
+    .field input,
+    .field select {
+      width: 100%;
+      min-height: 46px;
+      padding: 0.6rem 0.85rem;
+      border: 1px solid var(--line-strong);
+      border-radius: 6px;
+      background: var(--bg-parchment);
+      color: var(--espresso);
+      font-size: 0.94rem;
+    }
+
+    .field input:focus,
+    .field select:focus {
+      outline: none;
+      border-color: var(--terracotta);
+      box-shadow: 0 0 0 3px rgba(155, 58, 30, 0.14);
+    }
+
+    .field-error {
+      color: #A61C1C;
+      font-size: 0.8rem;
+      font-weight: 600;
+      min-height: 1.1em;
+      margin-top: 0.25rem;
+    }
+
+    .form-actions {
+      display: grid;
+      gap: 0.7rem;
+      margin-top: 0.3rem;
+    }
+
+    /* FAQ */
+    .faq-list {
+      max-width: 820px;
+      border-top: 1px solid var(--line-strong);
+      margin-top: 1.75rem;
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--line-strong);
+    }
+
+    .faq-item summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 1.15rem 2.5rem 1.15rem 0;
+      font-family: var(--font-display);
+      font-size: clamp(1.12rem, 1.55vw, 1.28rem);
+      color: var(--espresso);
+      position: relative;
+      min-height: 48px;
+      display: flex;
+      align-items: center;
+    }
+
+    .faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-item summary::after {
+      content: '+';
+      position: absolute;
+      right: 0.35rem;
+      font-family: var(--font-sans);
+      font-size: 1.45rem;
+      color: var(--terracotta);
+      line-height: 1;
+    }
+
+    .faq-item[open] summary::after {
+      content: '–';
+    }
+
+    .faq-item__body {
+      padding: 0 0 1.15rem;
+      font-size: 0.94rem;
+      color: var(--body);
+      max-width: 68ch;
+    }
+
+    /* Location */
+    .location-grid {
+      display: grid;
+      gap: 1.75rem;
+      margin-top: 2rem;
+    }
+
+    .location-card {
+      background: var(--bg-card);
+      border: 1px solid var(--line-strong);
+      border-radius: var(--radius);
+      padding: clamp(1.5rem, 3vw, 2.2rem);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.5rem;
+    }
+
+    .info-row {
+      padding: 0.82rem 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .info-row:last-child {
+      border-bottom: 0;
+    }
+
+    .info-row__label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--terracotta);
+      margin-bottom: 0.25rem;
+    }
+
+    .info-row__val {
+      font-size: 0.96rem;
+      font-weight: 600;
+      color: var(--espresso);
+    }
+
+    .info-row__val a:hover {
+      color: var(--terracotta);
+      text-decoration: underline;
+    }
+
+    .location-aside {
+      background: var(--herb);
+      color: #FFFDF9;
+      border-radius: var(--radius);
+      padding: clamp(1.75rem, 3.2vw, 2.4rem);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 1rem;
+      border-top: 4px solid var(--brass);
+    }
+
+    .location-aside h3 {
+      font-family: var(--font-display);
+      font-size: 1.55rem;
+      font-weight: 400;
+      margin: 0;
+    }
+
+    .location-aside p {
+      margin: 0;
+      color: #E2EDE6;
+      font-size: 0.93rem;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: #1B1410;
+      color: #E6DBD0;
+      padding: 2.75rem 0 5.5rem;
+      border-top: 2px solid var(--brass);
+    }
+
+    .footer-inner {
+      display: grid;
+      gap: 1.5rem;
+    }
+
+    .footer-brand {
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      color: #FFFDF9;
+      margin: 0 0 0.25rem;
+    }
+
+    .footer-sub {
+      font-size: 0.85rem;
+      color: #C2B4A5;
+      margin: 0;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem 1.4rem;
+      font-size: 0.88rem;
+    }
+
+    .footer-links a:hover {
+      color: #F4D28A;
+      text-decoration: underline;
+    }
+
+    .footer-bottom {
+      margin-top: 1.75rem;
+      padding-top: 1.15rem;
+      border-top: 1px solid rgba(230, 219, 208, 0.16);
+      font-size: 0.79rem;
+      color: #B4A595;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      left: 50%;
+      top: 1.15rem;
+      transform: translateX(-50%) translateY(-160%);
+      background: var(--espresso);
+      color: #FFFDF9;
+      border: 1px solid var(--brass);
+      padding: 0.75rem 1.2rem;
+      border-radius: 6px;
+      font-size: 0.87rem;
+      font-weight: 500;
+      z-index: 90;
+      box-shadow: 0 12px 26px rgba(0, 0, 0, 0.28);
+      transition: transform 0.25s ease;
+      max-width: calc(100vw - 2rem);
+      text-align: center;
+    }
+
+    .toast.is-visible {
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Responsive Breakpoints */
+    @media (min-width: 640px) {
+      .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .form-row-2 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .form-actions {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (min-width: 768px) {
+      .highlights-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+
+      .menu-controls {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .location-grid {
+        grid-template-columns: 1.2fr 0.8fr;
+      }
+
+      .footer-inner {
+        grid-template-columns: 1.2fr 1fr;
+        align-items: center;
+      }
+
+      .footer-links {
+        justify-content: flex-end;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .desktop-nav {
+        display: flex;
+      }
+
+      .menu-toggle {
+        display: none;
+      }
+
+      .menu-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .dining-grid {
+        grid-template-columns: 1.15fr 0.85fr;
+        gap: 3.5rem;
+      }
+
+      .reserve-grid {
+        grid-template-columns: 0.85fr 1.15fr;
+        gap: 3.5rem;
+      }
+
+      .site-footer {
+        padding-bottom: 2.5rem;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a href="#main" class="sr-only">Skip to main content</a>
+
+  <div class="preview-bar" id="previewBar" role="region" aria-label="Preview notice">
+    <div class="container preview-bar__inner">
+      <span>Concept Preview &bull; Demo created for review &mdash; final photos &amp; menu can be customized before launch.</span>
+      <button type="button" class="preview-bar__close" id="closePreviewBar" aria-label="Dismiss preview notice">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M4 4L12 12M12 4L4 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="#top" class="brand" aria-label="Utsav Restaurant Home">
+        <svg class="brand__logo" viewBox="0 0 42 42" fill="none" aria-hidden="true">
+          <rect x="1.5" y="1.5" width="39" height="39" rx="7" fill="#245338" stroke="#C5933A" stroke-width="1.5"/>
+          <path d="M21 9C16 14 14 18.5 14 22C14 25.9 17.1 29 21 29C24.9 29 28 25.9 28 22C28 18.5 26 14 21 9Z" stroke="#F8DFAA" stroke-width="1.8" stroke-linejoin="round"/>
+          <path d="M21 15V29M21 22L25 19" stroke="#F8DFAA" stroke-width="1.6" stroke-linecap="round"/>
+          <path d="M12 32.5H30" stroke="#C5933A" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <span>
+          <span class="brand__name">Utsav Restaurant</span>
+          <span class="brand__sub"><span class="veg-mark" aria-hidden="true"></span> Pure Veg &bull; Thane West</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#menu">Digital Menu</a>
+        <a href="#dining">Dining</a>
+        <a href="#reserve">Reserve Table</a>
+        <a href="#faq">FAQ</a>
+        <a href="#visit">Visit Us</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="bag-trigger" id="openCartBtn" aria-label="Open takeaway inquiry bag">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6 8H18L19 20H5L6 8Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+            <path d="M9 8V6C9 4.34 10.34 3 12 3C13.66 3 15 4.34 15 6V8" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+          </svg>
+          <span>Bag</span>
+          <span class="bag-count" id="headerBagCount">0</span>
+        </button>
+
+        <button type="button" class="menu-toggle" id="openMenuBtn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 7H20M4 12H20M4 17H20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="drawer-backdrop" id="mobileBackdrop"></div>
+    <div class="mobile-drawer__panel" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+      <div class="drawer-head">
+        <span class="brand__name">Utsav Restaurant</span>
+        <button type="button" class="menu-toggle" id="closeMenuBtn" aria-label="Close navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+      <nav class="mobile-drawer__nav" aria-label="Mobile menu links">
+        <a href="#menu">Digital Menu</a>
+        <a href="#dining">Dining &amp; Family Seating</a>
+        <a href="#reserve">Table Reservation</a>
+        <a href="#faq">Frequently Asked Questions</a>
+        <a href="#visit">Panch Pakhadi Location</a>
+      </nav>
+      <div class="mobile-drawer__foot">
+        <a href="tel:02225459000" class="btn btn--outline">Call 022 2545 9000</a>
+        <a href="https://wa.me/918591262510?text=Hello%20Utsav%20Restaurant%2C%20I%20would%20like%20to%20enquire%20about%20dining%20or%20takeaway." class="btn btn--herb" target="_blank" rel="noopener noreferrer">WhatsApp Us</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Takeaway Inquiry Mini-Cart Drawer -->
+  <div class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="drawer-backdrop" id="cartBackdrop"></div>
+    <aside class="cart-drawer__panel" role="dialog" aria-modal="true" aria-label="Takeaway and order inquiry bag">
+      <div class="cart-head">
+        <h2>Takeaway Inquiry Bag</h2>
+        <button type="button" class="menu-toggle" id="closeCartBtn" aria-label="Close takeaway bag">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="cart-body">
+        <div class="cart-empty" id="cartEmpty">
+          <p><strong>Your inquiry bag is empty.</strong></p>
+          <p style="font-size:0.88rem;">Add dishes from the digital menu to estimate your subtotal and send a ready-to-confirm takeaway or table pre-order on WhatsApp.</p>
+        </div>
+        <ul class="cart-list" id="cartList"></ul>
+      </div>
+
+      <div class="cart-foot">
+        <div class="cart-options">
+          <select id="cartOrderType" aria-label="Order preference">
+            <option value="Takeaway Pickup">Takeaway Pickup</option>
+            <option value="Dine-In Pre-Order">Dine-In Pre-Order</option>
+          </select>
+          <input type="text" id="cartCustomerName" placeholder="Your name (optional)" aria-label="Your name" />
+          <input type="text" id="cartDietNote" placeholder="Note: e.g., Jain preparation, less spicy" aria-label="Dietary or preparation note" />
+        </div>
+
+        <div class="cart-subtotal">
+          <span>Estimated Subtotal</span>
+          <strong id="cartSubtotal">₹0</strong>
+        </div>
+
+        <button type="button" class="btn btn--herb" id="sendCartWhatsApp">
+          Send Inquiry via WhatsApp
+        </button>
+        <div style="font-size:0.75rem;color:var(--muted);text-align:center;">
+          Prices per public listings. Restaurant confirms final availability &amp; bill on WhatsApp.
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <main id="main">
+    <!-- Full-Bleed Hero -->
+    <section class="hero" id="top">
+      <img src="./hero.jpg" alt="Pure vegetarian Indian feast featuring golden masala dosa on a banana leaf, paneer curry in a brass kadhai, fragrant veg dum biryani, garlic naan, and chilled chaas" width="1344" height="756" loading="eager" decoding="async" class="hero__media" />
+      <div class="hero__scrim" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero__inner">
+          <div class="hero__kicker">
+            <span class="veg-mark" aria-hidden="true"></span>
+            <span>100% Pure Veg &bull; Panch Pakhadi, Thane West</span>
+          </div>
+          <h1>Pure Veg Hospitality for Every Family Meal</h1>
+          <p class="hero__lead">
+            From crisp morning dosas and buttery idlis to rich paneer gravies, aromatic veg dum biryani, and chilled masala chaas &mdash; served daily in warm AC family seating on Arun Kumar Vaidya Road.
+          </p>
+          <div class="hero__actions">
+            <a href="#menu" class="btn btn--terracotta">Explore Digital Menu</a>
+            <a href="#reserve" class="btn btn--hero-outline">Reserve a Table</a>
+          </div>
+          <div class="hero__meta">
+            <span><strong>Open Daily:</strong> 8:00 AM &ndash; 11:30 PM</span>
+            <span><strong>Jain &amp; Vegan</strong> options available</span>
+            <span><strong>4.0&#9733;</strong> (1,395+ Google reviews)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Highlights Bar -->
+    <section class="highlights-bar" aria-label="Restaurant highlights">
+      <div class="container highlights-grid">
+        <div class="highlight-cell">
+          <div class="highlight-cell__title">100% Pure Veg</div>
+          <div class="highlight-cell__sub">Jain &amp; Vegan options available</div>
+        </div>
+        <div class="highlight-cell">
+          <div class="highlight-cell__title">4.0&#9733; Google Rating</div>
+          <div class="highlight-cell__sub">Across 1,395+ diner reviews</div>
+        </div>
+        <div class="highlight-cell">
+          <div class="highlight-cell__title">8 AM &ndash; 11:30 PM</div>
+          <div class="highlight-cell__sub">Breakfast, Lunch &amp; Dinner daily</div>
+        </div>
+        <div class="highlight-cell">
+          <div class="highlight-cell__title">AC Family Seating</div>
+          <div class="highlight-cell__sub">Takeaway &amp; wheelchair accessible</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Filterable Digital Menu -->
+    <section class="section" id="menu">
+      <div class="container">
+        <div class="menu-top">
+          <div>
+            <p class="eyebrow">Digital Menu &amp; Takeaway Estimator</p>
+            <h2 class="section-title">Explore favourites &amp; build your WhatsApp order</h2>
+            <p class="section-desc">
+              Filter by cuisine or search any dish instantly. Tap <strong>Add +</strong> to add items to your Takeaway Inquiry Bag and send a prefilled order directly to Utsav Restaurant.
+            </p>
+          </div>
+        </div>
+
+        <div class="menu-controls">
+          <div class="category-tabs" role="tablist" aria-label="Menu categories">
+            <button type="button" class="cat-tab" role="tab" aria-selected="true" data-cat="all">All (23)</button>
+            <button type="button" class="cat-tab" role="tab" aria-selected="false" data-cat="South Indian">South Indian (10)</button>
+            <button type="button" class="cat-tab" role="tab" aria-selected="false" data-cat="North Indian">North Indian (7)</button>
+            <button type="button" class="cat-tab" role="tab" aria-selected="false" data-cat="Chinese">Chinese (3)</button>
+            <button type="button" class="cat-tab" role="tab" aria-selected="false" data-cat="Beverages">Beverages (3)</button>
+          </div>
+
+          <div class="search-box">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/>
+              <path d="M20 20L16.5 16.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+            <input type="search" id="menuSearch" placeholder="Search dosa, paneer, biryani..." aria-label="Search menu items" />
+            <button type="button" class="search-clear" id="clearSearchBtn" aria-label="Clear search">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M4 4L12 12M12 4L4 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="menu-grid" id="menuGrid" aria-live="polite"></div>
+
+        <div class="menu-empty" id="menuEmpty">
+          <p><strong>No dishes match your search.</strong></p>
+          <button type="button" class="btn btn--outline" id="resetMenuBtn">Show All 23 Dishes</button>
+        </div>
+
+        <p class="menu-disclaimer">
+          <strong>Menu note:</strong> Prices shown as per public listings (ThreeBestRated &amp; magicpin). Please confirm the latest dine-in/takeaway menu and applicable taxes directly with the restaurant.
+        </p>
+      </div>
+    </section>
+
+    <!-- Dining & Family Gathering Info -->
+    <section class="section section--sand" id="dining">
+      <div class="container dining-grid">
+        <div>
+          <p class="eyebrow">Dining Experience</p>
+          <h2 class="section-title">Comfortable vegetarian dining from morning tiffin to late dinner</h2>
+          <p class="section-desc">
+            Conveniently positioned in Panch Pakhadi, Thane West, Utsav Restaurant brings together classic South Indian breakfast staples, hearty North Indian mains, Indo-Chinese favourites, and refreshing beverages under one roof.
+          </p>
+
+          <div class="dining-list">
+            <div class="dining-row">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M4 11H20M6 11V17C6 18.66 7.34 20 9 20H15C16.66 20 18 18.66 18 17V11M9 7H15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+              <div>
+                <h3>AC Family Seating</h3>
+                <p>Relaxed, air-conditioned dining hall designed for everyday family lunches, weekend dinners, and multi-generational gatherings.</p>
+              </div>
+            </div>
+            <div class="dining-row">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 20C12 20 5 15.5 5 9.5C5 6.46 7.46 4 10.5 4C12.24 4 13.79 4.81 14.8 6.08C15.8 4.81 17.36 4 19.1 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="12" cy="11" r="2.2" fill="currentColor"/>
+              </svg>
+              <div>
+                <h3>Jain &amp; Vegan Friendly</h3>
+                <p>Dedicated Jain and Vegan preparation options are available — simply mention your preference while ordering or reserving.</p>
+              </div>
+            </div>
+            <div class="dining-row">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <circle cx="12" cy="6" r="2" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M12 9V14H16.5L18.5 19M9 12.5C7.2 13.3 6 15.1 6 17.2C6 19.9 8.2 22 10.9 22C13.3 22 15.2 20.3 15.7 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <div>
+                <h3>Wheelchair Accessible &amp; Takeaway Ready</h3>
+                <p>Accessible seating and convenient takeaway packing for quick office lunches or home dinners across Panch Pakhadi and Thane West.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hours-plaque" aria-label="Daily meal service hours">
+          <p class="hours-plaque__kicker">Open Every Day</p>
+          <h3>Monday &ndash; Sunday<br />8:00 AM &ndash; 11:30 PM</h3>
+          <ul class="meal-slots">
+            <li><span>Morning Breakfast</span><strong>South Indian &amp; Idli</strong></li>
+            <li><span>Afternoon Lunch</span><strong>North Indian &amp; Biryani</strong></li>
+            <li><span>Evening Snacks</span><strong>Dosa, Manchurian &amp; Chaas</strong></li>
+            <li><span>Family Dinner</span><strong>Paneer Specials &amp; Desserts</strong></li>
+          </ul>
+          <a href="tel:02225459000" class="btn btn--hero-outline" style="width:100%;">Call Landline: 022 2545 9000</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Table Reservation Request Form -->
+    <section class="section section--espresso" id="reserve">
+      <div class="container reserve-grid">
+        <div style="display:grid;gap:1.15rem;">
+          <div>
+            <p class="eyebrow">Table Reservation Request</p>
+            <h2 class="section-title">Planning a family lunch or dinner?</h2>
+            <p class="section-desc">
+              Send your preferred date, guest count, and seating notes directly to Utsav Restaurant via WhatsApp or email to request a table in advance.
+            </p>
+          </div>
+          <div style="border-top:1px solid rgba(245,236,224,0.2);padding-top:1.15rem;display:grid;gap:0.65rem;font-size:0.93rem;color:#E7DCCE;">
+            <div><strong style="color:#F5D48D;">WhatsApp / Mobile:</strong> <a href="tel:+918591262510" style="text-decoration:underline;">+91 85912 62510</a></div>
+            <div><strong style="color:#F5D48D;">Landline:</strong> <a href="tel:02225459000" style="text-decoration:underline;">022 2545 9000</a></div>
+            <div><strong style="color:#F5D48D;">Alternate:</strong> <a href="tel:+919152982760" style="text-decoration:underline;">+91 91529 82760</a></div>
+            <div><strong style="color:#F5D48D;">Email:</strong> <a href="mailto:thaneutsav@gmail.com" style="text-decoration:underline;">thaneutsav@gmail.com</a></div>
+          </div>
+        </div>
+
+        <div class="reserve-card">
+          <form id="reserveForm" class="form-grid" novalidate>
+            <div class="field">
+              <label for="guestName">Full Name *</label>
+              <input type="text" id="guestName" name="guestName" placeholder="Enter your name" autocomplete="name" required />
+              <div class="field-error" id="guestNameError" role="alert"></div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="field">
+                <label for="guestCount">Number of Guests *</label>
+                <select id="guestCount" name="guestCount" required>
+                  <option value="2 Guests">2 Guests</option>
+                  <option value="4 Guests" selected>4 Guests</option>
+                  <option value="6 Guests">6 Guests</option>
+                  <option value="8 Guests">8 Guests</option>
+                  <option value="10–15 Guests (Family Group)">10&ndash;15 Guests (Family Group)</option>
+                  <option value="15+ Guests (Gathering)">15+ Guests (Gathering)</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="reserveDate">Preferred Date *</label>
+                <input type="date" id="reserveDate" name="reserveDate" required />
+                <div class="field-error" id="dateError" role="alert"></div>
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="field">
+                <label for="mealSlot">Meal Slot *</label>
+                <select id="mealSlot" name="mealSlot" required>
+                  <option value="Breakfast (8:00 AM – 11:30 AM)">Breakfast (8:00 &ndash; 11:30 AM)</option>
+                  <option value="Lunch (12:00 PM – 3:30 PM)">Lunch (12:00 &ndash; 3:30 PM)</option>
+                  <option value="Evening Snacks (4:00 PM – 6:45 PM)">Evening Snacks (4:00 &ndash; 6:45 PM)</option>
+                  <option value="Dinner (7:00 PM – 11:00 PM)" selected>Dinner (7:00 &ndash; 11:00 PM)</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="reserveNote">Dietary / Seating Note</label>
+                <input type="text" id="reserveNote" placeholder="e.g., Jain options, wheelchair table" />
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn--herb">Request via WhatsApp</button>
+              <button type="button" class="btn btn--outline" id="reserveEmailBtn">Request via Email</button>
+            </div>
+            <p style="font-size:0.79rem;color:var(--muted);margin:0;">This opens a prefilled reservation request for confirmation by the restaurant staff.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section class="section section--sand" id="faq">
+      <div class="container">
+        <p class="eyebrow">Frequently Asked Questions</p>
+        <h2 class="section-title">Dining &amp; takeaway details</h2>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Is Utsav Restaurant strictly pure vegetarian? Do you offer Jain and Vegan options?</summary>
+            <div class="faq-item__body">
+              Yes, Utsav Restaurant is a 100% Pure Veg restaurant in Panch Pakhadi, Thane West, with Jain and Vegan food options available upon request.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>What are your opening hours?</summary>
+            <div class="faq-item__body">
+              We are open every day (Monday through Sunday) from 8:00 AM to 11:30 PM, serving breakfast, lunch, evening snacks, and dinner.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>How does the Takeaway Inquiry Bag work?</summary>
+            <div class="faq-item__body">
+              Select dishes from our digital menu to calculate an estimated subtotal based on publicly listed prices. When ready, click &ldquo;Send Inquiry via WhatsApp&rdquo; inside the bag to send the itemized list directly to +91 85912 62510 so the restaurant can confirm availability, final pricing, and pickup time.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Do you have AC family seating and wheelchair access?</summary>
+            <div class="faq-item__body">
+              Yes. Utsav Restaurant offers air-conditioned family dining, takeaway service, and wheelchair-accessible facilities.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Are the listed menu prices final?</summary>
+            <div class="faq-item__body">
+              All dish prices displayed on this preview page are sourced from public listings (ThreeBestRated and magicpin). Please confirm the latest dine-in or takeaway menu rates directly with the restaurant before placing an order.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location Card -->
+    <section class="section" id="visit">
+      <div class="container">
+        <p class="eyebrow">Visit Us in Thane West</p>
+        <h2 class="section-title">Panch Pakhadi Location</h2>
+
+        <div class="location-grid">
+          <div class="location-card">
+            <div>
+              <div class="info-row">
+                <div class="info-row__label">Address</div>
+                <div class="info-row__val">Sarika Apartments, Arun Kumar Vaidya Road,<br />Panch Pakhadi, Thane West, Thane, Maharashtra 400606</div>
+              </div>
+              <div class="info-row">
+                <div class="info-row__label">Phone &amp; WhatsApp</div>
+                <div class="info-row__val">
+                  <a href="tel:+918591262510">+91 85912 62510</a> (WhatsApp) &bull;
+                  <a href="tel:02225459000">022 2545 9000</a> &bull;
+                  <a href="tel:+919152982760">+91 91529 82760</a>
+                </div>
+              </div>
+              <div class="info-row">
+                <div class="info-row__label">Email &amp; Social</div>
+                <div class="info-row__val">
+                  <a href="mailto:thaneutsav@gmail.com">thaneutsav@gmail.com</a> &bull;
+                  <a href="https://www.facebook.com/utsavrestaurant" target="_blank" rel="noopener noreferrer">Facebook Page</a>
+                </div>
+              </div>
+              <div class="info-row">
+                <div class="info-row__label">Hours</div>
+                <div class="info-row__val">Open Daily (Mon&ndash;Sun): 8:00 AM &ndash; 11:30 PM</div>
+              </div>
+            </div>
+
+            <div style="display:flex;flex-wrap:wrap;gap:0.75rem;">
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=Utsav+Restaurant+Sarika+Apartments+Arun+Kumar+Vaidya+Road+Panch+Pakhadi+Thane+West+400606" class="btn btn--terracotta" target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
+              <a href="https://wa.me/918591262510?text=Hello%20Utsav%20Restaurant%2C%20please%20share%20your%20location%20and%20today%27s%20specials." class="btn btn--outline" target="_blank" rel="noopener noreferrer">WhatsApp Directions</a>
+            </div>
+          </div>
+
+          <div class="location-aside">
+            <svg width="44" height="44" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+              <circle cx="22" cy="22" r="20" stroke="#F8DFAA" stroke-width="1.4"/>
+              <path d="M22 11C17.8 11 14.5 14.3 14.5 18.5C14.5 24.4 22 33 22 33C22 33 29.5 24.4 29.5 18.5C29.5 14.3 26.2 11 22 11Z" stroke="#F8DFAA" stroke-width="1.8" stroke-linejoin="round"/>
+              <circle cx="22" cy="18.5" r="3" fill="#F8DFAA"/>
+            </svg>
+            <h3>Easy to reach in Panch Pakhadi</h3>
+            <p>
+              Located at Sarika Apartments on Arun Kumar Vaidya Road in Thane West — welcoming families, office-goers, and takeaway guests every day until 11:30 PM.
+            </p>
+            <a href="tel:02225459000" class="btn btn--hero-outline">Call 022 2545 9000</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Floating Mini-Bar for Bag -->
+  <div class="floating-bag-bar" id="floatingBagBar" aria-live="polite">
+    <div class="floating-bag-bar__meta">
+      <span id="floatingBagItems">0 items selected</span>
+      <strong id="floatingBagTotal">₹0</strong>
+    </div>
+    <button type="button" class="btn btn--terracotta" id="floatingOpenCartBtn">View Bag &rarr;</button>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <p class="footer-brand">Utsav Restaurant (Pure Veg)</p>
+          <p class="footer-sub">Sarika Apartments, Arun Kumar Vaidya Road, Panch Pakhadi, Thane West 400606</p>
+        </div>
+        <div class="footer-links">
+          <a href="#menu">Digital Menu</a>
+          <a href="#dining">Dining</a>
+          <a href="#reserve">Reserve</a>
+          <a href="#visit">Location</a>
+          <a href="https://www.facebook.com/utsavrestaurant" target="_blank" rel="noopener noreferrer">Facebook</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Utsav Restaurant (Pure Veg), Thane West. Prices shown as per public listings.</span>
+        <span>Concept Preview &bull; Demo created for review &mdash; final photos &amp; menu can be customized before launch.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      // Verified public menu data ONLY (ThreeBestRated & magicpin)
+      var MENU_ITEMS = [
+        // South Indian
+        { id: 'medu-vada', name: 'Medu Vada Sambar', category: 'South Indian', price: 110 },
+        { id: 'sada-dosa', name: 'Sada Dosa', category: 'South Indian', price: 120 },
+        { id: 'masala-dosa', name: 'Masala Dosa', category: 'South Indian', price: 140 },
+        { id: 'butter-idli', name: 'Butter Idli', category: 'South Indian', price: 170 },
+        { id: 'ghee-idli', name: 'Ghee Idli', category: 'South Indian', price: 170 },
+        { id: 'dahi-idli', name: 'Dahi Idli', category: 'South Indian', price: 180 },
+        { id: 'neer-dosa', name: 'Neer Dosa', category: 'South Indian', price: 190 },
+        { id: 'cheese-masala-dosa', name: 'Cheese Masala Dosa', category: 'South Indian', price: 210 },
+        { id: 'paneer-masala-dosa', name: 'Paneer Masala Dosa', category: 'South Indian', price: 250 },
+        { id: 'spring-dosa', name: 'Spring Dosa', category: 'South Indian', price: 280 },
+        // North Indian
+        { id: 'paneer-palak', name: 'Paneer Palak', category: 'North Indian', price: 250 },
+        { id: 'veg-dum-biryani', name: 'Veg Dum Biryani', category: 'North Indian', price: 280 },
+        { id: 'palak-garlic-khichdi', name: 'Palak Garlic Khichdi Tadka', category: 'North Indian', price: 290 },
+        { id: 'paneer-lazeez', name: 'Paneer Lazeez', category: 'North Indian', price: 320 },
+        { id: 'paneer-lajawab', name: 'Paneer Lajawab', category: 'North Indian', price: 320 },
+        { id: 'paneer-tikka-masala', name: 'Paneer Tikka Masala', category: 'North Indian', price: 370 },
+        { id: 'paneer-pasanda', name: 'Paneer Pasanda', category: 'North Indian', price: 370 },
+        // Chinese
+        { id: 'manchow-soup', name: 'Manchow Soup', category: 'Chinese', price: 220 },
+        { id: 'veg-manchurian', name: 'Veg Manchurian', category: 'Chinese', price: 260 },
+        { id: 'paneer-chilli', name: 'Paneer Chilli', category: 'Chinese', price: 290 },
+        // Beverages
+        { id: 'masala-chaas', name: 'Masala Chaas', category: 'Beverages', price: 130 },
+        { id: 'sweet-lassi', name: 'Sweet Lassi', category: 'Beverages', price: 180 },
+        { id: 'cold-coffee', name: 'Cold Coffee', category: 'Beverages', price: 220 }
+      ];
+
+      var cart = {};
+      var activeCategory = 'all';
+      var searchTerm = '';
+
+      // Dismiss preview ribbon
+      var previewBar = document.getElementById('previewBar');
+      var closePreviewBar = document.getElementById('closePreviewBar');
+      if (closePreviewBar && previewBar) {
+        closePreviewBar.addEventListener('click', function () {
+          previewBar.hidden = true;
+        });
+      }
+
+      // Toast helper
+      var toast = document.getElementById('toast');
+      var toastTimer;
+      function showToast(msg) {
+        if (!toast) return;
+        toast.textContent = msg;
+        toast.classList.add('is-visible');
+        window.clearTimeout(toastTimer);
+        toastTimer = window.setTimeout(function () {
+          toast.classList.remove('is-visible');
+        }, 3000);
+      }
+
+      // Helper for escaping HTML safely
+      function escapeHtml(str) {
+        return String(str).replace(/[&<>"']/g, function (s) {
+          return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[s];
+        });
+      }
+
+      // Drawers (Mobile Nav + Cart)
+      var mobileDrawer = document.getElementById('mobileDrawer');
+      var openMenuBtn = document.getElementById('openMenuBtn');
+      var closeMenuBtn = document.getElementById('closeMenuBtn');
+      var mobileBackdrop = document.getElementById('mobileBackdrop');
+
+      var cartDrawer = document.getElementById('cartDrawer');
+      var openCartBtn = document.getElementById('openCartBtn');
+      var floatingOpenCartBtn = document.getElementById('floatingOpenCartBtn');
+      var closeCartBtn = document.getElementById('closeCartBtn');
+      var cartBackdrop = document.getElementById('cartBackdrop');
+
+      function setMobileMenu(open) {
+        if (!mobileDrawer) return;
+        mobileDrawer.classList.toggle('is-open', open);
+        mobileDrawer.setAttribute('aria-hidden', open ? 'false' : 'true');
+        if (openMenuBtn) openMenuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        document.body.style.overflow = open ? 'hidden' : '';
+        if (open && closeMenuBtn) closeMenuBtn.focus();
+        else if (!open && openMenuBtn) openMenuBtn.focus();
+      }
+
+      function setCartDrawer(open) {
+        if (!cartDrawer) return;
+        cartDrawer.classList.toggle('is-open', open);
+        cartDrawer.setAttribute('aria-hidden', open ? 'false' : 'true');
+        document.body.style.overflow = open ? 'hidden' : '';
+        if (open && closeCartBtn) closeCartBtn.focus();
+        else if (!open && openCartBtn) openCartBtn.focus();
+      }
+
+      if (openMenuBtn) openMenuBtn.addEventListener('click', function () { setMobileMenu(true); });
+      if (closeMenuBtn) closeMenuBtn.addEventListener('click', function () { setMobileMenu(false); });
+      if (mobileBackdrop) mobileBackdrop.addEventListener('click', function () { setMobileMenu(false); });
+      if (mobileDrawer) {
+        mobileDrawer.querySelectorAll('a').forEach(function (a) {
+          a.addEventListener('click', function () { setMobileMenu(false); });
+        });
+      }
+
+      if (openCartBtn) openCartBtn.addEventListener('click', function () { setCartDrawer(true); });
+      if (floatingOpenCartBtn) floatingOpenCartBtn.addEventListener('click', function () { setCartDrawer(true); });
+      if (closeCartBtn) closeCartBtn.addEventListener('click', function () { setCartDrawer(false); });
+      if (cartBackdrop) cartBackdrop.addEventListener('click', function () { setCartDrawer(false); });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+          if (cartDrawer && cartDrawer.classList.contains('is-open')) setCartDrawer(false);
+          else if (mobileDrawer && mobileDrawer.classList.contains('is-open')) setMobileMenu(false);
+        }
+      });
+
+      // Render Menu Grid
+      var menuGrid = document.getElementById('menuGrid');
+      var menuEmpty = document.getElementById('menuEmpty');
+      var menuSearch = document.getElementById('menuSearch');
+      var clearSearchBtn = document.getElementById('clearSearchBtn');
+      var resetMenuBtn = document.getElementById('resetMenuBtn');
+
+      function renderMenu() {
+        var q = searchTerm.trim().toLowerCase();
+        var visibleCount = 0;
+        var html = MENU_ITEMS.map(function (item) {
+          var catMatch = activeCategory === 'all' || item.category === activeCategory;
+          var textMatch = !q || item.name.toLowerCase().indexOf(q) !== -1 || item.category.toLowerCase().indexOf(q) !== -1;
+          var show = catMatch && textMatch;
+          if (show) visibleCount++;
+          var qty = cart[item.id] || 0;
+          var controlHtml = qty > 0
+            ? '<div class="qty-stepper" aria-label="Quantity for ' + escapeHtml(item.name) + '">' +
+                '<button type="button" data-action="dec" data-id="' + item.id + '" aria-label="Decrease quantity">&minus;</button>' +
+                '<span>' + qty + '</span>' +
+                '<button type="button" data-action="inc" data-id="' + item.id + '" aria-label="Increase quantity">+</button>' +
+              '</div>'
+            : '<button type="button" class="add-btn" data-action="add" data-id="' + item.id + '">Add +</button>';
+
+          return '<article class="dish-card"' + (show ? '' : ' hidden') + '>' +
+            '<div class="dish-info">' +
+              '<div class="dish-cat"><span class="veg-mark" aria-hidden="true"></span>' + escapeHtml(item.category) + '</div>' +
+              '<h3 class="dish-name">' + escapeHtml(item.name) + '</h3>' +
+              '<div class="dish-price">₹' + item.price + '</div>' +
+            '</div>' +
+            '<div class="dish-actions">' + controlHtml + '</div>' +
+          '</article>';
+        }).join('');
+
+        if (menuGrid) menuGrid.innerHTML = html;
+        if (menuEmpty) menuEmpty.classList.toggle('is-visible', visibleCount === 0);
+      }
+
+      // Update Cart UI & Totals
+      var headerBagCount = document.getElementById('headerBagCount');
+      var floatingBagBar = document.getElementById('floatingBagBar');
+      var floatingBagItems = document.getElementById('floatingBagItems');
+      var floatingBagTotal = document.getElementById('floatingBagTotal');
+      var cartList = document.getElementById('cartList');
+      var cartEmpty = document.getElementById('cartEmpty');
+      var cartSubtotal = document.getElementById('cartSubtotal');
+      var sendCartWhatsApp = document.getElementById('sendCartWhatsApp');
+
+      function getCartSummary() {
+        var totalItems = 0;
+        var subtotal = 0;
+        var entries = [];
+        MENU_ITEMS.forEach(function (item) {
+          var q = cart[item.id] || 0;
+          if (q > 0) {
+            totalItems += q;
+            subtotal += item.price * q;
+            entries.push({ item: item, qty: q, lineTotal: item.price * q });
+          }
+        });
+        return { totalItems: totalItems, subtotal: subtotal, entries: entries };
+      }
+
+      function renderCart() {
+        var summary = getCartSummary();
+        if (headerBagCount) headerBagCount.textContent = summary.totalItems;
+        if (cartSubtotal) cartSubtotal.textContent = '₹' + summary.subtotal;
+        if (floatingBagItems) {
+          floatingBagItems.textContent = summary.totalItems + (summary.totalItems === 1 ? ' item selected' : ' items selected');
+        }
+        if (floatingBagTotal) floatingBagTotal.textContent = '₹' + summary.subtotal;
+        if (floatingBagBar) floatingBagBar.classList.toggle('is-visible', summary.totalItems > 0);
+        if (cartEmpty) cartEmpty.hidden = summary.entries.length > 0;
+        if (sendCartWhatsApp) sendCartWhatsApp.disabled = summary.entries.length === 0;
+
+        if (cartList) {
+          cartList.innerHTML = summary.entries.map(function (entry) {
+            return '<li class="cart-item">' +
+              '<div>' +
+                '<div class="cart-item__name">' + escapeHtml(entry.item.name) + '</div>' +
+                '<div class="cart-item__price">₹' + entry.item.price + ' &times; ' + entry.qty + ' = <strong>₹' + entry.lineTotal + '</strong></div>' +
+              '</div>' +
+              '<div class="cart-item__controls">' +
+                '<button type="button" class="cart-mini-btn" data-action="dec" data-id="' + entry.item.id + '" aria-label="Decrease ' + escapeHtml(entry.item.name) + '">&minus;</button>' +
+                '<span style="min-width:18px;text-align:center;font-weight:700;font-size:0.88rem;">' + entry.qty + '</span>' +
+                '<button type="button" class="cart-mini-btn" data-action="inc" data-id="' + entry.item.id + '" aria-label="Increase ' + escapeHtml(entry.item.name) + '">+</button>' +
+                '<button type="button" class="cart-remove" data-action="remove" data-id="' + entry.item.id + '">Remove</button>' +
+              '</div>' +
+            '</li>';
+          }).join('');
+        }
+      }
+
+      function updateItemQty(id, delta, setZero) {
+        var current = cart[id] || 0;
+        var next = setZero ? 0 : Math.max(0, current + delta);
+        if (next === 0) {
+          delete cart[id];
+        } else {
+          cart[id] = next;
+        }
+        renderMenu();
+        renderCart();
+      }
+
+      function handleMenuOrCartClick(e) {
+        var btn = e.target.closest('button[data-action]');
+        if (!btn) return;
+        var action = btn.getAttribute('data-action');
+        var id = btn.getAttribute('data-id');
+        if (!id) return;
+        var found = MENU_ITEMS.find(function (m) { return m.id === id; });
+        if (action === 'add') {
+          updateItemQty(id, 1, false);
+          if (found) showToast(found.name + ' added to inquiry bag.');
+        } else if (action === 'inc') {
+          updateItemQty(id, 1, false);
+        } else if (action === 'dec') {
+          updateItemQty(id, -1, false);
+        } else if (action === 'remove') {
+          updateItemQty(id, 0, true);
+        }
+      }
+
+      if (menuGrid) menuGrid.addEventListener('click', handleMenuOrCartClick);
+      if (cartList) cartList.addEventListener('click', handleMenuOrCartClick);
+
+      // Category Tabs
+      var catTabs = document.querySelectorAll('.cat-tab');
+      catTabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          activeCategory = tab.getAttribute('data-cat');
+          catTabs.forEach(function (t) { t.setAttribute('aria-selected', t === tab ? 'true' : 'false'); });
+          renderMenu();
+        });
+      });
+
+      // Live Search
+      if (menuSearch) {
+        menuSearch.addEventListener('input', function () {
+          searchTerm = menuSearch.value;
+          if (clearSearchBtn) clearSearchBtn.classList.toggle('is-visible', searchTerm.length > 0);
+          renderMenu();
+        });
+      }
+
+      if (clearSearchBtn) {
+        clearSearchBtn.addEventListener('click', function () {
+          searchTerm = '';
+          if (menuSearch) {
+            menuSearch.value = '';
+            menuSearch.focus();
+          }
+          clearSearchBtn.classList.remove('is-visible');
+          renderMenu();
+        });
+      }
+
+      if (resetMenuBtn) {
+        resetMenuBtn.addEventListener('click', function () {
+          searchTerm = '';
+          activeCategory = 'all';
+          if (menuSearch) menuSearch.value = '';
+          if (clearSearchBtn) clearSearchBtn.classList.remove('is-visible');
+          catTabs.forEach(function (t) {
+            t.setAttribute('aria-selected', t.getAttribute('data-cat') === 'all' ? 'true' : 'false');
+          });
+          renderMenu();
+        });
+      }
+
+      // Send Cart Inquiry on WhatsApp
+      if (sendCartWhatsApp) {
+        sendCartWhatsApp.addEventListener('click', function () {
+          var summary = getCartSummary();
+          if (summary.entries.length === 0) {
+            showToast('Please add at least one dish to your bag first.');
+            return;
+          }
+          var orderType = document.getElementById('cartOrderType').value;
+          var customerName = (document.getElementById('cartCustomerName').value || '').trim();
+          var dietNote = (document.getElementById('cartDietNote').value || '').trim();
+
+          var lines = [
+            'Hello Utsav Restaurant (Pure Veg), I would like to enquire about a ' + orderType + ' order:'
+          ];
+          if (customerName) lines.push('Name: ' + customerName);
+          lines.push('');
+          summary.entries.forEach(function (entry) {
+            lines.push('- ' + entry.qty + ' x ' + entry.item.name + ' (₹' + entry.lineTotal + ')');
+          });
+          lines.push('');
+          lines.push('Estimated Subtotal (per public listing): ₹' + summary.subtotal);
+          if (dietNote) lines.push('Preference / Note: ' + dietNote);
+          lines.push('Please confirm current availability, final prices & ready time. Thank you!');
+
+          var waUrl = 'https://wa.me/918591262510?text=' + encodeURIComponent(lines.join('\n'));
+          window.open(waUrl, '_blank', 'noopener,noreferrer');
+          showToast('Opening WhatsApp with your itemized takeaway inquiry.');
+        });
+      }
+
+      // Reservation Form (Default date = today)
+      var reserveDate = document.getElementById('reserveDate');
+      if (reserveDate) {
+        var today = new Date();
+        var yyyy = today.getFullYear();
+        var mm = String(today.getMonth() + 1).padStart(2, '0');
+        var dd = String(today.getDate()).padStart(2, '0');
+        var todayStr = yyyy + '-' + mm + '-' + dd;
+        reserveDate.min = todayStr;
+        reserveDate.value = todayStr;
+      }
+
+      var reserveForm = document.getElementById('reserveForm');
+      var guestName = document.getElementById('guestName');
+      var guestCount = document.getElementById('guestCount');
+      var mealSlot = document.getElementById('mealSlot');
+      var reserveNote = document.getElementById('reserveNote');
+      var guestNameError = document.getElementById('guestNameError');
+      var dateError = document.getElementById('dateError');
+      var reserveEmailBtn = document.getElementById('reserveEmailBtn');
+
+      function validateReservation() {
+        var ok = true;
+        if (guestName.value.trim().length < 2) {
+          guestNameError.textContent = 'Please enter your name.';
+          ok = false;
+        } else {
+          guestNameError.textContent = '';
+        }
+        if (!reserveDate.value) {
+          dateError.textContent = 'Please choose a preferred date.';
+          ok = false;
+        } else {
+          dateError.textContent = '';
+        }
+        if (!ok) {
+          if (guestNameError.textContent) guestName.focus();
+          else reserveDate.focus();
+        }
+        return ok;
+      }
+
+      function buildReservationMsg() {
+        var msg = 'Hello Utsav Restaurant (Pure Veg), I would like to request a table reservation.\n' +
+          'Name: ' + guestName.value.trim() + '\n' +
+          'Guests: ' + guestCount.value + '\n' +
+          'Date: ' + reserveDate.value + '\n' +
+          'Meal Slot: ' + mealSlot.value;
+        var note = reserveNote.value.trim();
+        if (note) msg += '\nNote: ' + note;
+        msg += '\nPlease confirm availability. Thank you!';
+        return msg;
+      }
+
+      if (reserveForm) {
+        reserveForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          if (!validateReservation()) return;
+          var waUrl = 'https://wa.me/918591262510?text=' + encodeURIComponent(buildReservationMsg());
+          window.open(waUrl, '_blank', 'noopener,noreferrer');
+          showToast('Opening WhatsApp with your table reservation request.');
+        });
+      }
+
+      if (reserveEmailBtn) {
+        reserveEmailBtn.addEventListener('click', function () {
+          if (!validateReservation()) return;
+          var subject = 'Table Reservation Request - ' + reserveDate.value + ' (' + guestCount.value + ')';
+          window.location.href = 'mailto:thaneutsav@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(buildReservationMsg());
+          showToast('Opening your email app with the reservation request.');
+        });
+      }
+
+      // Initial render
+      renderMenu();
+      renderCart();
+    })();
+  </script>
+</body>
+</html>
